@@ -11,7 +11,7 @@
 کیوں ؟
 ![علم، ادب اور بین الاقوامی فن کی دنیا](https://scontent.flhe38-1.fna.fbcdn.net/v/t39.30808-6/468361300_1109922490734939_2692905777569769915_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=aa7b47&_nc_eui2=AeHID7gKF4qAipyBBwmxX3jrmM1_eHx2PySYzX94fHY_JP-m4ylAI1_nilsaD3Y-_y7hVNBtPjShVT8jRiPbwhVu&_nc_ohc=AfUz8dqyAuYQ7kNvgGz-Fm9&_nc_zt=23&_nc_ht=scontent.flhe38-1.fna&_nc_gid=At30V8O8ZWTmm7FUDm0o_Yq&oh=00_AYBk4aFMLDpI7yXnuCyQG9ygHAB2rjagk2JcAdqfO0dZWQ&oe=674DE95F)
 
-# Husband Wife
+# H/W
 اپنے بچے کے ساتھ ڈیل کرنے سے انسان کے جسم اور دل و دماغ کو کتنی طاقت ملتی ھے ،،،
 بچے کو دور سے دیکھنا - ۔۔۔۔۔ 78 کلوریز
 بچے کی آواز سننا ،،،،،،،،،،، 112 کلوریز 
