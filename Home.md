@@ -44,5 +44,5 @@ Comments
 بہت سے صاحبان علم میں یہ غلط فہمی پائی جاتی ھے کہ یہ اقبال کا شعر ھے ، یہ اقبال کا شعر بالکل بھی نہیں ھے ، اس وقت نام ذھن میں نہیں آ رھا ، یہ ایک پوری نظم ھے جو سرگودھا کے ایک وکیل ھاشمی صاحب مرحوم کی تخلیق ھے ، یہ اقبال کے ھی ھم عصر تھے ۔۔۔
 
 
-![My Unicorn](https://www.facebook.com/photo/?fbid=1941839556243486&set=gm.4075849435976613&idorvanity=3295912140637017).
+![My Unicorn](https://scontent.flhe38-1.fna.fbcdn.net/v/t39.30808-6/468323673_1941839559576819_806532342841118825_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=1&ccb=1-7&_nc_sid=aa7b47&_nc_eui2=AeHXGjECNWI_8A3QnSwVl2qlxNOzSphvHJHE07NKmG8ckYdyS0Ie0zDkbQiTARaWuSqGrZogdsIwoX8H_ZPqITcF&_nc_ohc=4g9XGHnjMigQ7kNvgGOhiK2&_nc_zt=23&_nc_ht=scontent.flhe38-1.fna&_nc_gid=AVXskRksTo8LuNVQqZ3nkWC&oh=00_AYAtRi134DhxLv1LXn2iPpRte7q6JiesmdTyUTTnXJP1EA&oe=674DED79).
 
